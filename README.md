@@ -47,6 +47,15 @@ RATIO è una piattaforma di Decision Intelligence premium per la selezione execu
 - Sezione "RATIO · PROFESSIONAL SPORT" aggiunta a `index.html` e `en_index.html`
 - sitemap.xml aggiornato (30 URL, 2026-08-19)
 
+### Fase 6 — Insight #26 (COMPLETO — in attesa di deploy, 2026-12-02)
+- `insight-26.html` + `en_insight-26.html` — "Una decisione può raggiungere il suo obiettivo e creare un rischio che non avevamo previsto." / "A decision can achieve its goal and create a risk we had not foreseen."
+- Nuovi framework: la Catena RATIO delle Conseguenze (5 passaggi: Decisione, Effetto Diretto, Reazioni, Conseguenze Indirette, Nuovo Contesto) e la Mappa RATIO delle Conseguenze Indirette (5 dimensioni: Obiettivo, Soggetti Coinvolti, Effetti Collaterali, Interdipendenze, Conseguenze Future)
+- `.cover-26` aggiunto a `insights.css`
+- Card "ARTICLE 26" aggiunta in `insights.html` + `en_insights.html` (dopo l'Insight #25, nella griglia degli insight più recenti)
+- sitemap.xml aggiornato con le 2 nuove URL (`insight-26.html`, `en_insight-26.html`), lastmod 2026-12-02
+- Collegamenti interni a Insight #25, #21, #16
+- Nessun articolo preesistente è stato modificato
+
 ### Fase 5 — Insight #25 (COMPLETO — in attesa di deploy, 2026-11-25)
 - `insight-25.html` + `en_insight-25.html` — "Quando gli incentivi premiano una scelta, ma l'organizzazione ne paga il prezzo." / "When incentives reward a choice, but the organisation pays the price."
 - Nuovo framework: la Mappa RATIO degli Incentivi Decisionali (5 dimensioni: Obiettivo, Incentivo, Esposizione, Orizzonte Temporale, Allineamento)
