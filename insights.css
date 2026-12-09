@@ -390,6 +390,16 @@
     linear-gradient(162deg, rgba(5,7,13,1) 0%, rgba(7,8,9,1) 52%, rgba(5,8,12,1) 100%);
 }
 
+/* COVER 27 — decisional visibility gap — blue (information) / gold (decision) / red (hidden risk) / green (informed judgement) */
+.cover-27 {
+  background:
+    radial-gradient(ellipse 54% 42% at 20% 20%, rgba(99,179,237,0.13) 0%, transparent 52%),
+    radial-gradient(ellipse 46% 36% at 80% 16%, rgba(212,175,55,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse 44% 38% at 50% 70%, rgba(239,68,68,0.09) 0%, transparent 48%),
+    radial-gradient(ellipse 40% 42% at 86% 86%, rgba(63,209,122,0.06) 0%, transparent 44%),
+    linear-gradient(160deg, rgba(5,7,13,1) 0%, rgba(6,8,11,1) 52%, rgba(5,8,12,1) 100%);
+}
+
 /* COVER 26 — second-order effects — blue (interdependence) / gold (decision) / red (unforeseen risk) / green (value) */
 .cover-26 {
   background:

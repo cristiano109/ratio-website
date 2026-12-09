@@ -47,6 +47,16 @@ RATIO è una piattaforma di Decision Intelligence premium per la selezione execu
 - Sezione "RATIO · PROFESSIONAL SPORT" aggiunta a `index.html` e `en_index.html`
 - sitemap.xml aggiornato (30 URL, 2026-08-19)
 
+### Fase 7 — Insight #27 (COMPLETO — in attesa di deploy, 2026-12-09)
+- `insight-27.html` + `en_insight-27.html` — "Il rischio non è soltanto ciò che il Board non sa. È ciò che l'organizzazione sa e non gli arriva." / "Risk is not only what the Board does not know. It is what the organisation knows and that does not reach it."
+- Nuovo concetto: il divario di visibilità decisionale
+- Nuovo framework: la Catena RATIO di Integrità dell'Informazione (5 condizioni: Origine, Significato, Rilevanza, Trasmissione, Valutazione) e la Verifica RATIO di Visibilità Decisionale (7 domande: Origine, Integrità, Completezza Decisionale, Rilevanza, Tempestività, Responsabilità, Giudizio)
+- `.cover-27` aggiunto a `insights.css`
+- Card "ARTICLE 27" aggiunta in `insights.html` + `en_insights.html` (dopo l'Insight #26, nella griglia degli insight più recenti)
+- sitemap.xml aggiornato con le 2 nuove URL (`insight-27.html`, `en_insight-27.html`), lastmod 2026-12-09
+- Collegamenti interni a Insight #11, #25, #17, #16
+- Nessun articolo preesistente è stato modificato
+
 ### Fase 6 — Insight #26 (COMPLETO — in attesa di deploy, 2026-12-02)
 - `insight-26.html` + `en_insight-26.html` — "Una decisione può raggiungere il suo obiettivo e creare un rischio che non avevamo previsto." / "A decision can achieve its goal and create a risk we had not foreseen."
 - Nuovi framework: la Catena RATIO delle Conseguenze (5 passaggi: Decisione, Effetto Diretto, Reazioni, Conseguenze Indirette, Nuovo Contesto) e la Mappa RATIO delle Conseguenze Indirette (5 dimensioni: Obiettivo, Soggetti Coinvolti, Effetti Collaterali, Interdipendenze, Conseguenze Future)
