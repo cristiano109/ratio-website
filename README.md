@@ -27,6 +27,15 @@ RATIO è una piattaforma di Decision Intelligence premium per la selezione execu
 
 ## ✅ Fasi Completate
 
+### Fase 8 — Founder Editions Carousel in Homepage (COMPLETO — in attesa di deploy, 2026-12-10)
+- Nuovo carosello premium black & gold "Founder Editions" inserito nella prima schermata di `index.html` + `en_index.html`, subito sotto il blocco hero esistente (headline, CTA, dashboard panel tutti preservati invariati)
+- 2 slide: **THE RATIO MINDSET — Founder Edition (EN)** e **IL PENSIERO RATIO — Founder Edition (IT)**, con copertine ufficiali, frecce di navigazione, indicatori a pallino, auto-rotazione lenta (7s) con pausa su hover/focus/touch e rispetto di `prefers-reduced-motion`
+- Bottone di download EPUB gratuito, prominente, per ciascun libro — nessuna registrazione richiesta, funziona ovunico incluso UAE (file serviti come asset statici dello stesso dominio, nessuna dipendenza da Apple Books)
+- File nuovi: `css/founder-editions-carousel.css`, `js/founder-editions-carousel.js`
+- Immagini nuove: `images/the-ratio-mindset-cover-en.png`, `images/il-pensiero-ratio-cover-it.png` (copertine ufficiali fornite dal Founder)
+- EPUB nuovi: `downloads/THE-RATIO-MINDSET-Founder-Edition.epub`, `downloads/IL-PENSIERO-RATIO-Founder-Edition.epub`
+- Zero perdita di contenuto, zero modifiche SEO/URL, zero perdita di funzionalità esistente — verificato con screenshot desktop e mobile su entrambe le lingue
+
 ### Fase 1 — Volume I Digital Book (DEPLOYATO)
 - `libro-vol1.html` + `en_libro-vol1.html` — libro digitale 10 capitoli
 - VOLUMI link aggiunto a tutte le navbar

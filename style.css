@@ -1248,6 +1248,11 @@ h1, h2, h3, h4 {
   .section-split-header { grid-template-columns: 1fr; gap: 22px; }
 }
 
+/* Founder Editions carousel — ensure it never inherits the 2-col hero grid width
+   (it lives inside .hero-section but is placed after .hero-container as a
+   separate full-width block; this rule only guards against grid stretch). */
+.fe-carousel-outer { grid-column: 1 / -1; }
+
 @media (max-width: 900px) {
   .cards-grid.three-col { grid-template-columns: 1fr; }
   .process-timeline { grid-template-columns: 1fr 1fr; }

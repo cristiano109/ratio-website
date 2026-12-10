@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
   <link rel="stylesheet" href="./style-2.css" />
   <link rel="stylesheet" href="./style-v3.css" />
+  <link rel="stylesheet" href="./css/founder-editions-carousel.css" />
 
   <!-- SPORT TEASER SECTION — scoped styles (shared with index.html) -->
   <style>
@@ -322,6 +323,7 @@
       <div class="hero-scan-sweep" aria-hidden="true"></div>
     </div>
 
+    <div class="hero-stack">
     <div class="container hero-container">
 
       <!-- LEFT COLUMN -->
@@ -473,6 +475,85 @@
         </div>
       </aside>
     </div>
+
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span class="scroll-label">SCROLL</span>
+    </div>
+
+    <!-- ============================
+         FOUNDER EDITIONS CAROUSEL
+         Two free books by the Founder — direct EPUB download
+    ============================= -->
+    <div class="container">
+      <section class="fe-carousel-section reveal-block" data-reveal="fade-up-slow" aria-label="Founder's books — Founder Editions">
+        <div class="fe-carousel" data-fe-carousel role="region" aria-roledescription="carousel" aria-label="Founder Editions — free books">
+          <div class="fe-carousel-label">
+            <span class="fe-carousel-label-line"></span>
+            <span>FROM THE FOUNDER OF RATIO</span>
+            <span class="fe-free-tag">FREE · EPUB</span>
+          </div>
+
+          <div class="fe-viewport">
+            <button type="button" class="fe-arrow fe-arrow-prev" aria-label="Previous book"><i class="fas fa-chevron-left"></i></button>
+            <button type="button" class="fe-arrow fe-arrow-next" aria-label="Next book"><i class="fas fa-chevron-right"></i></button>
+
+            <div class="fe-track">
+              <!-- SLIDE 1 — EN -->
+              <div class="fe-slide" aria-hidden="false">
+                <div class="fe-cover-wrap">
+                  <div class="fe-cover-glow" aria-hidden="true"></div>
+                  <span class="fe-edition-ribbon">FOUNDER ED.</span>
+                  <img src="./images/the-ratio-mindset-cover-en.png" alt="Cover of the book THE RATIO MINDSET — Founder Edition, by Cristiano Ludovisi" loading="lazy" width="300" height="450" />
+                </div>
+                <div class="fe-info">
+                  <div class="fe-eyebrow-row">
+                    <span class="fe-lang-tag">EN</span>
+                    <span class="fe-kicker">Philosophy of Decision Intelligence</span>
+                  </div>
+                  <h3 class="fe-title">THE RATIO MINDSET</h3>
+                  <p class="fe-subtitle">The Founder's foundational work on the philosophy of Decision Intelligence. <strong>English edition</strong>, free, instantly downloadable.</p>
+                </div>
+                <div class="fe-actions">
+                  <a class="fe-download-btn" href="./downloads/THE-RATIO-MINDSET-Founder-Edition.epub" download aria-label="Download THE RATIO MINDSET free in EPUB format">
+                    <i class="fas fa-download" aria-hidden="true"></i>
+                    <span>Download free EPUB</span>
+                  </a>
+                  <span class="fe-format-note">.EPUB · no sign-up required · works everywhere</span>
+                </div>
+              </div>
+
+              <!-- SLIDE 2 — IT -->
+              <div class="fe-slide" aria-hidden="true">
+                <div class="fe-cover-wrap">
+                  <div class="fe-cover-glow" aria-hidden="true"></div>
+                  <span class="fe-edition-ribbon">FOUNDER ED.</span>
+                  <img src="./images/il-pensiero-ratio-cover-it.png" alt="Cover of the book IL PENSIERO RATIO — Founder Edition, by Cristiano Ludovisi" loading="lazy" width="300" height="450" />
+                </div>
+                <div class="fe-info">
+                  <div class="fe-eyebrow-row">
+                    <span class="fe-lang-tag">IT</span>
+                    <span class="fe-kicker">Philosophy of Decision Intelligence</span>
+                  </div>
+                  <h3 class="fe-title">IL PENSIERO RATIO</h3>
+                  <p class="fe-subtitle">The Founder's foundational work on the philosophy of Decision Intelligence. <strong>Italian edition</strong>, free, instantly downloadable.</p>
+                </div>
+                <div class="fe-actions">
+                  <a class="fe-download-btn" href="./downloads/IL-PENSIERO-RATIO-Founder-Edition.epub" download aria-label="Download IL PENSIERO RATIO free in EPUB format">
+                    <i class="fas fa-download" aria-hidden="true"></i>
+                    <span>Download free EPUB</span>
+                  </a>
+                  <span class="fe-format-note">.EPUB · no sign-up required · works everywhere</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="fe-dots" role="tablist" aria-label="Select book"></div>
+        </div>
+      </section>
+    </div>
+    </div><!-- /hero-stack -->
 
     <div class="hero-scroll-indicator" aria-hidden="true">
       <div class="scroll-line"></div>
@@ -1331,6 +1412,7 @@
     </div>
   </footer>
 
+  <script src="./js/founder-editions-carousel.js"></script>
   <script src="./main.js"></script>
 </body>
 </html>
