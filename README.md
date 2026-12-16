@@ -9,7 +9,7 @@ RATIO è una piattaforma di Decision Intelligence premium per la selezione execu
 
 ---
 
-## 🗺️ Sitemap Completa (32 URL — 16 IT + 16 EN) — aggiornato 2026-11-11
+## 🗺️ Sitemap Completa (34 URL — 17 IT + 17 EN) — aggiornato 2026-12-16
 
 | Pagina | IT | EN |
 |--------|----|----|
@@ -19,7 +19,7 @@ RATIO è una piattaforma di Decision Intelligence premium per la selezione execu
 | Volume I (Insight 1–10) | `libro-vol1.html` | `en_libro-vol1.html` |
 | **Volume II (Insight 11–20)** | **`libro-vol2.html`** | **`en_libro-vol2.html`** |
 | **Professional Sport** | **`sport.html`** | **`en_sport.html`** |
-| Insight 1–23 | `insight-1.html` … `insight-23.html` | `en_insight-1.html` … `en_insight-23.html` |
+| Insight 1–28 | `insight-1.html` … `insight-28.html` | `en_insight-1.html` … `en_insight-28.html` |
 
 > Nota: a partire da novembre 2026, `insights.html`/`en_insights.html` mostrano solo le card Volume I, Volume II e gli insight 21–23 (i futuri nuovi insight si aggiungono qui); gli Insight 1–20 restano pubblicati ai loro URL individuali (richiamati dai capitoli dei volumi) ma non più come card nella griglia.
 
@@ -27,14 +27,28 @@ RATIO è una piattaforma di Decision Intelligence premium per la selezione execu
 
 ## ✅ Fasi Completate
 
-### Fase 8 — Founder Editions Carousel in Homepage (COMPLETO — in attesa di deploy, 2026-12-10)
+### Fase 9 — Insight #28 (COMPLETO — in attesa di deploy, 2026-12-16)
+- `insight-28.html` + `en_insight-28.html` — "Conoscere un rischio non significa aver deciso che cosa farne." / "Knowing a risk does not mean having decided what to do about it."
+- Nuovo concetto: il divario di risposta decisionale (un rischio può essere conosciuto, comunicato e compreso senza che l'organizzazione abbia deciso esplicitamente cosa farne)
+- Nuovo framework: la Catena RATIO della Risposta Decisionale (6 passaggi: Segnale, Rilevanza, Alternative, Autorità, Impegno, Verifica) e le 5 Risposte al Rischio (Accettare, Ridurre, Trasferire/Condividere, Evitare, Approfondire)
+- Distinzione rischio accettato vs. rischio tollerato, concetto di rischio residuo, scenario executive (dipendenza da fornitore strategico), ruolo dell'IA nell'identificazione del rischio vs. responsabilità decisionale, applicazione alla selezione executive, framework di verifica a 7 domande, "Principio RATIO #28" di chiusura
+- `.cover-28` aggiunto a `insights.css` (gradiente radiale oro/rosso/verde/blu coerente con la palette inline della pagina)
+- Card "ARTICLE 28" aggiunta in `insights.html` + `en_insights.html` (dopo l'Insight #27, nella griglia degli insight più recenti)
+- sitemap.xml aggiornato con le 2 nuove URL (`insight-28.html`, `en_insight-28.html`), lastmod 2026-12-16
+- Collegamenti interni a Insight #27, #23, #20, #17, #16
+- Contenuto italiano mantenuto integralmente fedele al testo fornito; versione inglese tradotta fedelmente per il sito bilingue
+- Verifica visiva (screenshot) eseguita su `insight-28.html`, `en_insight-28.html`, `insights.html`, `en_insights.html`: titoli, diagramma di copertina, nav e card tutti renderizzati correttamente
+- Nessun articolo preesistente è stato modificato
+
+### Fase 8 — Founder Editions Carousel in Homepage (DEPLOYATO — live su ratioapp.co, 2026-12-10)
 - Nuovo carosello premium black & gold "Founder Editions" inserito nella prima schermata di `index.html` + `en_index.html`, subito sotto il blocco hero esistente (headline, CTA, dashboard panel tutti preservati invariati)
 - 2 slide: **THE RATIO MINDSET — Founder Edition (EN)** e **IL PENSIERO RATIO — Founder Edition (IT)**, con copertine ufficiali, frecce di navigazione, indicatori a pallino, auto-rotazione lenta (7s) con pausa su hover/focus/touch e rispetto di `prefers-reduced-motion`
-- Bottone di download EPUB gratuito, prominente, per ciascun libro — nessuna registrazione richiesta, funziona ovunico incluso UAE (file serviti come asset statici dello stesso dominio, nessuna dipendenza da Apple Books)
-- File nuovi: `css/founder-editions-carousel.css`, `js/founder-editions-carousel.js`
-- Immagini nuove: `images/the-ratio-mindset-cover-en.png`, `images/il-pensiero-ratio-cover-it.png` (copertine ufficiali fornite dal Founder)
-- EPUB nuovi: `downloads/THE-RATIO-MINDSET-Founder-Edition.epub`, `downloads/IL-PENSIERO-RATIO-Founder-Edition.epub`
-- Zero perdita di contenuto, zero modifiche SEO/URL, zero perdita di funzionalità esistente — verificato con screenshot desktop e mobile su entrambe le lingue
+- Bottone di download EPUB gratuito, prominente, per ciascun libro — nessuna registrazione richiesta, funziona ovunque incluso UAE (file serviti come asset statici dello stesso dominio, nessuna dipendenza da Apple Books)
+- File nuovi (serviti dalla ROOT del repo, stessa cartella di `index.html`, per coerenza con gli altri asset del sito come `style-v3.css`/`main.js`/`ratio-logo.png`): `founder-editions-carousel.css`, `founder-editions-carousel.js`
+- Immagini nuove: `the-ratio-mindset-cover-en.png`, `il-pensiero-ratio-cover-it.png` (copertine ufficiali fornite dal Founder)
+- EPUB nuovi: `THE-RATIO-MINDSET-Founder-Edition.epub`, `IL-PENSIERO-RATIO-Founder-Edition.epub`
+- Copie di backup degli stessi 6 file mantenute anche in `css/`, `js/`, `images/`, `downloads/` nel progetto (non referenziate da nessun HTML — solo archivio interno)
+- Zero perdita di contenuto, zero modifiche SEO/URL, zero perdita di funzionalità esistente — verificato live con controlli HTTP diretti su ratioapp.co (tutti i 6 file + pagine 200 OK, EPUB serviti come `application/epub+zip`) e conferma visiva dell'utente dopo hard refresh
 
 ### Fase 1 — Volume I Digital Book (DEPLOYATO)
 - `libro-vol1.html` + `en_libro-vol1.html` — libro digitale 10 capitoli
